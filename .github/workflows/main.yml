@@ -1,14 +1,14 @@
+
 name: haroon khan
 
 on:
- push: 
-   branches: [ main ]
-   
-   jobs:
-    demo: 
-    runs-on: ubento-latest 
+  push:
+    branches: [main]
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
 
     steps:
-    name: greetings 
-    rum: echo" hello greetings my friend"
-    
+      - name: greetings
+        run: echo "hello greetings my friend"
